@@ -1,0 +1,8 @@
+{
+  "name": "Final Cascade Biomass Decision Help",
+  "description": "An interactive 3-question branching decision tree recommending optimal biomass-to-biochar thermochemical conversion processes, post-treatment guidance, and yield parameter analytics for EU Interreg Cascade/THREE C circular economy projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
